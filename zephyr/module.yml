@@ -1,3 +1,5 @@
+name: split_cs42
 build:
+  cmake: .
   settings:
     board_root: .
